@@ -38,14 +38,7 @@ claude-code(2_1_88)/
    该项目采用了 TypeScript (源码位于 `src` 目录下)，可以使用如下命令进行编译：
    ```bash
 
-<!-- project-chart:start -->
 
-## Project Composition
-
-<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/claude_code" width="100%"></a>
-
-<sub>1910 files by type · snapshot 2026-12-02</sub>
-<!-- project-chart:end -->
 
    # 具体执行命令参考项目内原本的 package.json 中的 scripts
    npm run build
@@ -55,6 +48,15 @@ claude-code(2_1_88)/
 
 - **API Key**：在使用 Claude Code 进行任何实际的请求调用时，需要向环境变量中注入有效的 `ANTHROPIC_API_KEY`。
 - **模块说明**：源码中涵盖了不同的运行模块，包含 CLI 工具 (`cli.js`)，核心处理工具 (`tools.ts`, `QueryEngine.ts`)，以及 VSCode 调试支持。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/claude_code" width="100%"></a>
+
+<sub>1910 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
 
 ## 许可
 
