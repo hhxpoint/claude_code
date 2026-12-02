@@ -37,6 +37,16 @@ claude-code(2_1_88)/
 3. **运行与编译**：
    该项目采用了 TypeScript (源码位于 `src` 目录下)，可以使用如下命令进行编译：
    ```bash
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/claude_code" width="100%"></a>
+
+<sub>1910 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
    # 具体执行命令参考项目内原本的 package.json 中的 scripts
    npm run build
    ```
